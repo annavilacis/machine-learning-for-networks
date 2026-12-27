@@ -1,6 +1,6 @@
 # Machine Learning for Networks
 
-A collection of practical assignments developed as part of the Machine Learning for Networks course at Universitat Pompeu Fabra (UPF).
+A collection of practical assignments developed as part of the Machine Learning for Networks course.
 
 The project explores the application of machine learning, deep learning and distributed learning techniques to wireless communication networks, with a particular focus on Wi-Fi optimization, performance prediction, sensing and localization.
 
@@ -60,12 +60,10 @@ machine-learning-for-networks/
 └── README.md
 ```
 
-Each directory contains the corresponding notebook and supporting files available in the original coursework.
-
 The notebooks can be explored using Jupyter Notebook or Google Colab. Some require adjustments to the original dataset paths, and Lab 1 requires the external Komondor simulation environment.
 
 ## Academic Context
 
-This repository contains collaborative academic work developed as part of the Machine Learning for Networks course at Universitat Pompeu Fabra.
+This repository contains collaborative academic work developed as part of the Machine Learning for Networks course.
 
 The assignments were completed as a group and demonstrate the practical application of machine learning techniques to telecommunications and wireless networking problems.
